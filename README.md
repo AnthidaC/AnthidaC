@@ -54,18 +54,6 @@ Team game development project with 7 developers.
 ![Postman](https://img.shields.io/badge/Postman-orange?style=flat-square)
 ---
 
-# 📊 GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=AnthidaC&show_icons=true&theme=tokyonight)
-
----
-
-# 🔥 Most Used Languages
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AnthidaC&layout=compact&theme=tokyonight)
-
----
-
 # 🧠 Currently Learning
 
 - System Design
