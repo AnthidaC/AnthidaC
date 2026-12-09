@@ -6,11 +6,12 @@
 
 🏆 **NSC 2025 Finalist** · 🌐 **TOEIC 755** · 🛠️ **Building Zero-Monthly-Fee Tools for Real Operations**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-anthida.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://anthida.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Anthida_Chaksan-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anthida-chaksan)
 [![Email](https://img.shields.io/badge/Email-anthida.chak%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anthida.chak@gmail.com)
-[![Portfolio Repo](https://img.shields.io/badge/Portfolio_Code-Next.js_16-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnthidaC/porfolio)
-<!-- Uncomment after deploying anthida.dev/services and setting up LINE OA:
-[![Services](https://img.shields.io/badge/Hire_Me-Services_%26_Pricing-0ea5e9?style=for-the-badge&logo=rocket&logoColor=white)](https://anthida.dev/services)
+[![Portfolio Repo](https://img.shields.io/badge/Portfolio_Code-Next.js_16-334155?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnthidaC/porfolio)
+<!-- Uncomment after deploying /services and setting up LINE OA:
+[![Services](https://img.shields.io/badge/Hire_Me-Services_%26_Pricing-0ea5e9?style=for-the-badge&logo=rocket&logoColor=white)](https://anthida.vercel.app/services)
 [![LINE OA](https://img.shields.io/badge/LINE_OA-Contact-06c755?style=for-the-badge&logo=line&logoColor=white)](https://lin.ee/YOUR_LINE_OA_CODE)
 -->
 
@@ -76,10 +77,11 @@
 
 Need a custom web tool, interactive catalog/configurator, automated PDF/Google Sheets workflow, or offline desktop/mobile utility without monthly SaaS lock-in?
 
+- 🌐 **Portfolio:** [anthida.vercel.app](https://anthida.vercel.app)
 - 📧 **Email:** [anthida.chak@gmail.com](mailto:anthida.chak@gmail.com)
 - 💼 **LinkedIn:** [linkedin.com/in/anthida-chaksan](https://www.linkedin.com/in/anthida-chaksan)
 - 💻 **Portfolio Repo:** [github.com/AnthidaC/porfolio](https://github.com/AnthidaC/porfolio)
 <!-- Uncomment after deploying /services and LINE OA:
-- 🌐 **Services & Pricing:** https://anthida.dev/services
+- 🚀 **Services & Pricing:** https://anthida.vercel.app/services
 - 💬 **LINE OA:** https://lin.ee/YOUR_LINE_OA_CODE
 -->
