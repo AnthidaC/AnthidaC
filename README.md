@@ -7,11 +7,11 @@
 🏆 **NSC 2025 Finalist** · 🌐 **TOEIC 755** · 🛠️ **Building Zero-Monthly-Fee Tools for Real Operations**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-anthida.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://anthida.vercel.app)
+[![Services](https://img.shields.io/badge/Hire_Me-Services_%26_Pricing-0ea5e9?style=for-the-badge&logo=rocket&logoColor=white)](https://anthida.vercel.app/services)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Anthida_Chaksan-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anthida-chaksan)
 [![Email](https://img.shields.io/badge/Email-anthida.chak%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anthida.chak@gmail.com)
 [![Portfolio Repo](https://img.shields.io/badge/Portfolio_Code-Next.js_16-334155?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnthidaC/porfolio)
-<!-- Uncomment after deploying /services and setting up LINE OA:
-[![Services](https://img.shields.io/badge/Hire_Me-Services_%26_Pricing-0ea5e9?style=for-the-badge&logo=rocket&logoColor=white)](https://anthida.vercel.app/services)
+<!-- Uncomment after setting up LINE OA:
 [![LINE OA](https://img.shields.io/badge/LINE_OA-Contact-06c755?style=for-the-badge&logo=line&logoColor=white)](https://lin.ee/YOUR_LINE_OA_CODE)
 -->
 
@@ -21,7 +21,7 @@
 
 ## 🔒 Featured Commercial & Private Products
 
-> Systems built for real-world operations and small businesses — source repositories are kept private for commercial licensing and IP protection. Live walkthroughs, sandbox demos, and setup inquiries are available via **[Email](mailto:anthida.chak@gmail.com?subject=Product%20Demo%20%2F%20Setup%20Inquiry)** or **[LinkedIn](https://www.linkedin.com/in/anthida-chaksan)**.
+> Systems built for real-world operations and small businesses — source repositories are kept private for commercial licensing and IP protection. Live packages, pricing, and setup inquiries are available at **[anthida.vercel.app/services](https://anthida.vercel.app/services)**, via **[Email](mailto:anthida.chak@gmail.com?subject=Product%20Demo%20%2F%20Setup%20Inquiry)**, or on **[LinkedIn](https://www.linkedin.com/in/anthida-chaksan)**.
 
 ### 1. WoodLaser Studio `🔒 Private Repo`
 **Custom Laser Engraving & NFC Craft Web App (Admin Studio + Customer Booth Kiosk + LightBurn Pipeline)**
@@ -32,7 +32,7 @@
   - **1-Click LightBurn Export:** Outputs layer-separated **LightBurn SVG** (`C00-Engrave` black / `C02-CutOutline` red via Potrace), **600 DPI B&W PNG**, and realistic wood previews.
   - **Zero-Server Sync & Deployment:** Real-time order queue, organized `01_raw/` + `02_custom/` folders, 21-column Google Sheets + Google Drive sync (built-in Apps Script template), BannerStudio (A4 posters & Add LINE QR), Docker with runtime `URL_BASE`, and Cloudflare Quick Tunnel support.
 - **Stack:** `TypeScript` · `React` · `Node.js / Express` · `Potrace` · `Gemini / OpenAI API` · `Google Sheets & Drive API` · `Docker`
-- **Inquiries:** 📧 [Request Demo or Shop Setup](mailto:anthida.chak@gmail.com?subject=WoodLaser%20Studio%20Inquiry) · 💼 [Message on LinkedIn](https://www.linkedin.com/in/anthida-chaksan)
+- **Inquiries:** 🚀 [Packages & Pricing](https://anthida.vercel.app/services) · 📧 [Request Demo or Shop Setup](mailto:anthida.chak@gmail.com?subject=WoodLaser%20Studio%20Inquiry) · 💼 [Message on LinkedIn](https://www.linkedin.com/in/anthida-chaksan)
 <!-- Uncomment when DEMO_MODE & video demo are published:
 - **Live Preview:** 🎥 [Watch 30s Demo Video](VIDEO_DEMO_URL) · 🌐 [Try Sandbox Demo](WOODLASER_DEMO_URL)
 -->
@@ -47,7 +47,7 @@
   - **Security & Portability:** Salted SHA-256 PIN lock with auto-lock, compressed receipt vault, AES-256 encrypted `.tlbackup` export/restore, `.xlsx` / `.zip` export, and optional user-owned Supabase sync.
   - **Quality Assurance:** Tested with Vitest unit suites (16 tests) covering FX conversion, phase budgets, CSV parsing, PIN hashing, AES-256 backup encryption, and What-If simulations.
 - **Stack:** `TypeScript` · `React` · `Dexie (IndexedDB)` · `Electron` · `Capacitor 8` · `Vitest` · `Supabase (Optional)`
-- **Inquiries:** 📧 [Request Custom Offline / Desktop Build](mailto:anthida.chak@gmail.com?subject=Custom%20Offline%20App%20Inquiry)
+- **Inquiries:** 🚀 [Packages & Pricing](https://anthida.vercel.app/services) · 📧 [Request Custom Offline / Desktop Build](mailto:anthida.chak@gmail.com?subject=Custom%20Offline%20App%20Inquiry)
 
 ---
 
@@ -77,11 +77,11 @@
 
 Need a custom web tool, interactive catalog/configurator, automated PDF/Google Sheets workflow, or offline desktop/mobile utility without monthly SaaS lock-in?
 
+- 🚀 **Services & Pricing:** [anthida.vercel.app/services](https://anthida.vercel.app/services)
 - 🌐 **Portfolio:** [anthida.vercel.app](https://anthida.vercel.app)
 - 📧 **Email:** [anthida.chak@gmail.com](mailto:anthida.chak@gmail.com)
 - 💼 **LinkedIn:** [linkedin.com/in/anthida-chaksan](https://www.linkedin.com/in/anthida-chaksan)
 - 💻 **Portfolio Repo:** [github.com/AnthidaC/porfolio](https://github.com/AnthidaC/porfolio)
-<!-- Uncomment after deploying /services and LINE OA:
-- 🚀 **Services & Pricing:** https://anthida.vercel.app/services
+<!-- Uncomment after setting up LINE OA:
 - 💬 **LINE OA:** https://lin.ee/YOUR_LINE_OA_CODE
 -->
